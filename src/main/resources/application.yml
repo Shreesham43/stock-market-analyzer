@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: stock-market-analyzer
+  ai:
+    model:
+      chat: openai
+    openai:
+      api-key:
+      base-url: https://api.perplexity.ai
+      chat:
+        completions-path: /chat/completions
+        options:
+          model: sonar-pro
+          temperature: 0.2
+      embedding:
+        enabled: false
+
+tiingo:
+  base-url: https://api.tiingo.com
+  search-name-path: /tiingo/utilities/search
+  live-price-path: /iex
+  api-key:
+
+logging:
+  level:
+    root: DEBUG
